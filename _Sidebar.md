@@ -1,11 +1,11 @@
 ## Home 
 
-[text](Home)
+[Ir a home](Home)
 
 ## About  
 
-[text](About)
+[Ir a about](About)
 
 ## Contact
 
-[text](Contact)
+[Ir a contact](Contact)
