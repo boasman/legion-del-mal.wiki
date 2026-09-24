@@ -3,3 +3,5 @@
 Algun texto de relleno 
 
 ## subtitulo 
+
+Ir a la pagina de [contacto ](https://github.com/boasman/legion-del-mal/wiki/Contact)
